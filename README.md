@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/30360383/README.md)# Service Recovery: Your First Two Weeks
+[README.md](https://github.com/user-attachments/files/30360383/README.md) # Service Recovery: Your First Two Weeks
 
 An onboarding module built as an instructional design portfolio piece for a **fictional** hospitality group, Coastline Hotels & Resorts. No real company, guest, or employee data is involved.
 
