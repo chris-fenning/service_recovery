@@ -2,7 +2,7 @@
 
 An onboarding module built as an instructional design portfolio piece for a **fictional** hospitality group, Coastline Hotels & Resorts. No real company, guest, or employee data is involved.
 
-**View the live course: https://chris-fenning.github.io/service_recovery/**
+**View the live course: https://chris-fenning.github.io/Service-Recovery-Hospitality-Onboarding/**
 
 ---
 
